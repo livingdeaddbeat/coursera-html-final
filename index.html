@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Urban Nature Photo Journal</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Urban Nature Photo Journal</h1>
+      <p>
+        A simple HTML page demonstrating semantic structure, images, lists, and accessibility best
+        practices.
+      </p>
+    </header>
+
+    <main id="main-content">
+      <section aria-labelledby="section-intro">
+        <h2 id="section-intro">What this page contains</h2>
+
+        <ul>
+          <li>Three semantic sections (header, main, footer + sections inside main)</li>
+          <li>At least three images with descriptive alt text</li>
+          <li>A list with three or more items</li>
+        </ul>
+
+        <p>
+          External resource:
+          <a href="https://wave.webaim.org/" target="_blank" rel="noopener noreferrer">
+            WAVE Web Accessibility Evaluation Tool
+          </a>
+        </p>
+      </section>
+
+      <section aria-labelledby="section-gallery">
+        <h2 id="section-gallery">Mini gallery</h2>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=60"
+            width="1200"
+            height="800"
+            alt="Sunlight shining through tall green trees in a forest"
+          />
+          <figcaption>Forest light — a reminder to look up sometimes.</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=60"
+            width="1200"
+            height="800"
+            alt="A city park path with benches and trees during golden hour"
+          />
+          <figcaption>City park — nature still exists between buildings.</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=60"
+            width="1200"
+            height="800"
+            alt="Mountain landscape with a lake and dramatic clouds"
+          />
+          <figcaption>Mountains and lake — calm view for a busy mind.</figcaption>
+        </figure>
+      </section>
+
+      <section aria-labelledby="section-steps">
+        <h2 id="section-steps">How to check this page</h2>
+        <ol>
+          <li>Run the W3C HTML validator to confirm correct syntax.</li>
+          <li>Run WAVE to confirm accessibility checks (headings, alt text, contrast).</li>
+          <li>Fix any warnings and re-check until clean.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made for a Coursera HTML final project. © 2026</p>
+    </footer>
+  </body>
+</html>
